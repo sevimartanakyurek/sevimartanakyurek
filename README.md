@@ -2,7 +2,7 @@
 
 **Product Designer at [IDESSE](https://idesse.com.tr)** — mobile-first apps for enterprise workflows.
 
-Landscape architect turned product designer, with 5+ years in B2B and B2C products. I share case study reviews on [YouTube](https://www.youtube.com/@ux.sevimming) and sometimes write on [Medium](https://medium.com/@sevimartan).
+I create content about design, tech and careers. On [YouTube](https://www.youtube.com/@ux.sevimming), I walk through my own case studies. I keep building personal projects, and sometimes I write on [Medium](https://medium.com/@sevimartan).
 
 ---
 
