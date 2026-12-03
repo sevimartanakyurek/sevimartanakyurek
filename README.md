@@ -1,18 +1,20 @@
-# Hi, I'm Sevim 👋
+# I'm Sevim 🌱
 
-**Digital Product Designer** based in İstanbul.
+**Product Designer at [IDESSE](https://idesse.com.tr)**: designing mobile-first apps for enterprise workflows.
 
-I design digital products end to end, from research and UX flows to polished UI and design systems, and I work closely with engineering to bring them to life.
+I started out as a landscape architect and wandered into product design, so I still think of interfaces a bit like gardens: paths people walk, places they pause, things that need room to grow. 5+ years across automotive, e-commerce, healthcare and education, B2B and B2C. Before IDESSE I spent four years at Nextlua as an outsourced design partner, designing for Garenta, İkinciyeni and Getiraraç. Sometimes I write about design on [Medium](https://medium.com/@sevimartan).
 
-### What I work on
+---
 
-- 🎨 Product & UX design
-- 🧩 Design systems and component libraries
-- 🔁 Design-to-code handoff and prototyping
+### Currently
 
-### Tools
+- Leading UX end to end at [IDESSE](https://idesse.com.tr): research, user flows, wireframes, prototypes and UI for enterprise mobile apps
+- Building and documenting a design system, with a process diary living right next to the components
+- Leveling up in UX research, and turning ideas into working prototypes with Claude, Cursor and Figma Make
+- Vibe-coding small personal projects (WIP) on the side
 
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-![Framer](https://img.shields.io/badge/Framer-0055FF?style=flat&logo=framer&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+---
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/sevimartan)
+[![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=flat&logo=dribbble&logoColor=white)](https://dribbble.com/sevimartan)
+[![Medium](https://img.shields.io/badge/Medium-000000?style=flat&logo=medium&logoColor=white)](https://medium.com/@sevimartan)
