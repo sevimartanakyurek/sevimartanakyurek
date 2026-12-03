@@ -9,7 +9,7 @@ I create content about design, tech and careers. On [YouTube](https://www.youtub
 ### Currently
 
 - Designing mobile apps at [IDESSE](https://idesse.com.tr): enterprise workflows, endless forms, and making them feel less like paperwork
-- Bringing a design system into a legacy project: untangling old screens one component at a time, with a process diary so future me knows why I did that
+- Trying to bring a design system into a legacy project: slowly untangling old screens, one component at a time, with a process diary so future me knows why I did that
 - Recording case studies for [YouTube](https://www.youtube.com/@ux.sevimming): my own projects, my own mistakes, and what I'd do differently
 - Personal projects (WIP) to help me spend less, have better habits, and actually finish a design portfolio (lol)
 
